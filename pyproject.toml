@@ -1,0 +1,6 @@
+[project]
+name = "penumbra-lab"
+version = "0.1.0"
+description = "Toy simulation of Penumbra shadow-key mass certificates for sparse attention: per-key quantization error bounds vs chunk-summary tree bounds"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
